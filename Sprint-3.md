@@ -1,6 +1,6 @@
 Beginning of sprint : 31/03/2023 \
 End of sprint : 21/03/2023 \
-Last commit of sprint : 
+Last commit of sprint : \
 Scrum master : Tim
 
 ### Scrum master review : 
